@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 43a768c229a15cd468a33e119650b2ff
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 107098
+  packageName: 2D Game Kit
+  packageVersion: 3.0
+  assetPath: Assets/2DGamekit/Art/TileMapPalettes/Tileset/TilesetGamekit.prefab
+  uploadId: 680389

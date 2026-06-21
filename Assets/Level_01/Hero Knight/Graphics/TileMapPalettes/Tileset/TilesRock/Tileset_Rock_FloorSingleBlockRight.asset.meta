@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 6a9799b6cb149d64bb1cb850c06035c4
+timeCreated: 1501679322
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 107098
+  packageName: 2D Game Kit
+  packageVersion: 3.0
+  assetPath: Assets/2DGamekit/Art/TileMapPalettes/Tileset/TilesRock/Tileset_Rock_FloorSingleBlockRight.asset
+  uploadId: 680389

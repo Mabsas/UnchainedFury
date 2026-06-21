@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 6b1689db8d84d64479a29f730eaa43d1
+timeCreated: 1504619461
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 107098
+  packageName: 2D Game Kit
+  packageVersion: 3.0
+  assetPath: Assets/2DGamekit/Art/TileMapPalettes/Tileset/TilesAlien/Tileset_Alien_31.asset
+  uploadId: 680389

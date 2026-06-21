@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 7faa80a864e64894eb56daa2b15b86e7
+timeCreated: 1501679315
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 107098
+  packageName: 2D Game Kit
+  packageVersion: 3.0
+  assetPath: Assets/2DGamekit/Art/TileMapPalettes/Tileset/TilesRock/Tileset_Rock_Ceiling0.asset
+  uploadId: 680389

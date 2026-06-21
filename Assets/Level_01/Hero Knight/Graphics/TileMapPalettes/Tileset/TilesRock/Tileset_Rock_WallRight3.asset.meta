@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: fc33cc827a6abd2458c68ed8997ff6c8
+timeCreated: 1501679317
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 107098
+  packageName: 2D Game Kit
+  packageVersion: 3.0
+  assetPath: Assets/2DGamekit/Art/TileMapPalettes/Tileset/TilesRock/Tileset_Rock_WallRight3.asset
+  uploadId: 680389

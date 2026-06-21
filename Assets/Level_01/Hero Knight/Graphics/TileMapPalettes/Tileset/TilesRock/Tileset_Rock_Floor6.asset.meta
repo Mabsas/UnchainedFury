@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: b0d7dc9a26e91344eae44f1a78901be5
+timeCreated: 1501679314
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 107098
+  packageName: 2D Game Kit
+  packageVersion: 3.0
+  assetPath: Assets/2DGamekit/Art/TileMapPalettes/Tileset/TilesRock/Tileset_Rock_Floor6.asset
+  uploadId: 680389

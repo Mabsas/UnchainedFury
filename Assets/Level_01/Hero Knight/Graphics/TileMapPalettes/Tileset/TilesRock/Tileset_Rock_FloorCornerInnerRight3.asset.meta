@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: eb47bab0ce2af2d489063e21f830be70
+timeCreated: 1501679317
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 107098
+  packageName: 2D Game Kit
+  packageVersion: 3.0
+  assetPath: Assets/2DGamekit/Art/TileMapPalettes/Tileset/TilesRock/Tileset_Rock_FloorCornerInnerRight3.asset
+  uploadId: 680389

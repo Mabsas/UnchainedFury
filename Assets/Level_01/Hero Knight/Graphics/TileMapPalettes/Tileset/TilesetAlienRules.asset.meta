@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 84eb8b4d030d17842b5fb8481e5ffce5
+timeCreated: 1501679367
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 107098
+  packageName: 2D Game Kit
+  packageVersion: 3.0
+  assetPath: Assets/2DGamekit/Art/TileMapPalettes/Tileset/TilesetAlienRules.asset
+  uploadId: 680389

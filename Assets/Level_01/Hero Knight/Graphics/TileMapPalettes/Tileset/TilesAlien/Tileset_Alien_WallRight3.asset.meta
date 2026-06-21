@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: bd833f4ab6821b34b9743d91870b7988
+timeCreated: 1504619469
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 107098
+  packageName: 2D Game Kit
+  packageVersion: 3.0
+  assetPath: Assets/2DGamekit/Art/TileMapPalettes/Tileset/TilesAlien/Tileset_Alien_WallRight3.asset
+  uploadId: 680389

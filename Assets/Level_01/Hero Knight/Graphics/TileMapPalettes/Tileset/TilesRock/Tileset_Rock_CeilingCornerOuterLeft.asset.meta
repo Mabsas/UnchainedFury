@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 9c56ab57db1537c45aeeb9b2960f7c3d
+timeCreated: 1501679315
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 107098
+  packageName: 2D Game Kit
+  packageVersion: 3.0
+  assetPath: Assets/2DGamekit/Art/TileMapPalettes/Tileset/TilesRock/Tileset_Rock_CeilingCornerOuterLeft.asset
+  uploadId: 680389

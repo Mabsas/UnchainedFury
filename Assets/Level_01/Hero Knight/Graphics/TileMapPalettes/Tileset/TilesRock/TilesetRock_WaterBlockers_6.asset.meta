@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: e604ec43d45b528478af1db2c1d0c796
+timeCreated: 1503588863
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 107098
+  packageName: 2D Game Kit
+  packageVersion: 3.0
+  assetPath: Assets/2DGamekit/Art/TileMapPalettes/Tileset/TilesRock/TilesetRock_WaterBlockers_6.asset
+  uploadId: 680389

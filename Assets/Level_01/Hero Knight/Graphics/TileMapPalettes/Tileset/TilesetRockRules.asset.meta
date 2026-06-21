@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: bc46bfe078b6f264f85c4fd42c60adb6
+timeCreated: 1501679367
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 107098
+  packageName: 2D Game Kit
+  packageVersion: 3.0
+  assetPath: Assets/2DGamekit/Art/TileMapPalettes/Tileset/TilesetRockRules.asset
+  uploadId: 680389
